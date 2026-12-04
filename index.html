@@ -212,7 +212,7 @@ body.viendo-reporte{padding-bottom:0}
     <div id="salida"></div>
     <button type="button" id="btn-restaurar" class="secundario">Borrar todos los datos</button>
   </section>
-  <footer>DDH-Mix · v0.6.0 · funciona sin conexión</footer>
+  <footer>DDH-Mix · v0.6.1 · funciona sin conexión</footer>
 </main>
 
 <nav class="acciones">
@@ -1144,7 +1144,7 @@ function tiempos({ vertido, vLechada, qBomba, qDescarga, vInterior = 0, vAnular 
     h += '<h2>Tiempos</h2>' + tiemposH;
     if (control) h += '<h2>Control en obra</h2>' + tabla([fila('Densidad medida', `${fmt(num(st.densMedida), 0)} g/L`), fila('Diferencia con la calculada', `${control.difGL >= 0 ? '+' : ''}${fmt(control.difGL, 0)} g/L (${control.difPct >= 0 ? '+' : ''}${fmt(control.difPct, 1)} %)`)]);
     if (u.avisos && u.avisos.length) h += '<h2>Avisos</h2><div class="avisos">' + u.avisos.map((a) => `<p>${esc(a)}</p>`).join('') + '</div>';
-    h += '<p class="pie">DDH-Mix v0.6.0 · Cálculo orientativo: verificar en obra la densidad del agua, el volumen cargado y la densidad de la lechada.</p>';
+    h += '<p class="pie">DDH-Mix v0.6.1 · Cálculo orientativo: verificar en obra la densidad del agua, el volumen cargado y la densidad de la lechada.</p>';
     return h;
   }
 

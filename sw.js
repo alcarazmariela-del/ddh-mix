@@ -1,14 +1,14 @@
 // Programa de respaldo (service worker): guarda la app en el equipo para que funcione sin señal.
-// Versión 0.6.0. Cada versión nueva usa otra caché y borra la anterior.
-const CACHE = 'calc-campo-0.6.0';
+// Versión 0.6.1. Cada versión nueva usa otra caché y borra la anterior.
+const CACHE = 'calc-campo-0.6.1';
 const ARCHIVOS = [
   './',
   'index.html',
   'manifest.webmanifest',
-  'iconos/icono.svg',
-  'iconos/icono-192.png',
-  'iconos/icono-512.png',
-  'iconos/icono-maskable-512.png',
+  'icono.svg',
+  'icono-192.png',
+  'icono-512.png',
+  'icono-maskable-512.png',
 ];
 
 self.addEventListener('install', (e) => {
